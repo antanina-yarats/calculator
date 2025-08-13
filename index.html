@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  
+<form>
+
+<h1>Let's split our rental costs!</h1>
+
+<h5>If you don't have certain costs, type zero (0)</h5>
+
+<p>Number of tenants</p>
+<input id ="people" type="text">
+
+<p>Enter your monthly rent</p>
+<input id ="rent" type="text" >
+
+<p>Your holding deposit</p>
+<input id ="deposit" type="text placeholder="a payment to reserve a property for you">
+
+<p>Electricity bill</p>
+<input id ="electricity" type="text">
+
+<p>Water bill</p>
+<input id ="water" type="text">
+
+<p>Waste removal bill</p>
+<input id ="waste" type="text">
+
+<p>Internet</p>
+<input id ="internet" type="text">
+
+<p>Cable TV</p>
+<input id ="TV" type="text">
+
+<p>Maintenance costs (for home owners)</p>
+<input id ="maintenance" type="text" >
+
+<p>Other costs</p>
+<input id ="other" type="text" placeholder="sum of costs">
+
+<br>
+
+<button id="calculateButton">Calculate</button>
+
+</form>
+
+<div id="resultBoxes">
+
+<div id="rentalBox">
+ <span>Rental costs</span>
+ <span>$</span>
+ <span id="rentalSum"></span>
+ <span>per person</span>
+</div>
+
+<div id="utilityBox">
+  <span>Utility bills</span>
+  <span>$</span>
+  <span id="utilitySum"></span>
+  <span>per person</span>
+
+</div>
+
+<div id="totalBox">
+    <span>Total sum</span>
+    <span>$</span>
+    <span id="totalSum"></span>
+    <span>per person</span>
+
+</div>
+
+</div>
+
+
+</div>
+                       
+
+                                                      
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.8.0/gsap.min.js"></script>
+<script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="script.js"></script>
+    
+</body>
+</html>
